@@ -1,0 +1,41 @@
+<!ELEMENT cifp (alumne*, professor*)>
+
+<!-- Elements comuns -->
+<!ELEMENT alumne (nom, llinatges, data_naixement?, correu?, telefon?, adreca?, data_matricula, curs)>
+<!ATTLIST alumne
+  id CDATA #REQUIRED
+>
+
+<!ELEMENT professor (nom, llinatges, data_naixement?, correu?, telefon?, adreca?, data_incorporacio, departament, assignatura*)>
+<!ATTLIST professor
+  id CDATA #REQUIRED
+>
+
+<!ELEMENT nom (#PCDATA)>
+<!ELEMENT llinatges (#PCDATA)>
+<!ELEMENT data_naixement (#PCDATA)>
+<!ELEMENT correu (#PCDATA)>
+<!ELEMENT telefon (#PCDATA)>
+<!ELEMENT adreca (#PCDATA)>
+
+<!-- Alumnes -->
+<!ELEMENT data_matricula (#PCDATA)>
+<!ELEMENT curs (DAM | DAW | ASIX | SMX | SEIA | ER | AUT)>
+
+<!-- Professors -->
+<!ELEMENT data_incorporacio (#PCDATA)>
+<!ELEMENT departament (Informatica | Electricitat | Automocio)>
+
+<!-- Assignatures (repetibles) -->
+<!ELEMENT assignatura (nom_assignatura, data_inici?, data_final?)>
+<!ATTLIST assignatura
+  id_assignatura CDATA #REQUIRED
+>
+
+<!ELEMENT nom_assignatura (#PCDATA)>
+<!ATTLIST nom_assignatura
+  cicle (DAM | DAW | ASIX | SMX | SEIA | ER | AUT) #REQUIRED
+>
+
+<!ELEMENT data_inici (#PCDATA)>
+<!ELEMENT data_final (#PCDATA)>

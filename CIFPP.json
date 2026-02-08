@@ -1,0 +1,49 @@
+{
+  "$schema": "CIFPPauCasesnoves.schema.json",
+  "cifp": {
+    "alumne": [
+      {
+        "id": 1001,
+        "nom": "Maria",
+        "llinatges": "Garcia Pons",
+        "data_naixement": "2004-11-23",
+        "correu": "maria.garcia@paucasesnoves.cat",
+        "telefon": "600123456",
+        "adreca": "C/ Major 12, Inca",
+        "data_matricula": "2023-09-15",
+        "curs": "DAM"
+      },
+      {
+        "id": 1002,
+        "nom": "Joan",
+        "llinatges": "Ferrer Riera",
+        "data_matricula": "2024-09-16",
+        "curs": "SMX"
+      }
+    ],
+    "professor": [
+      {
+        "id": 2001,
+        "nom": "Neus",
+        "llinatges": "Servera Rosselló",
+        "correu": "neus.servera@paucasesnoves.cat",
+        "data_incorporacio": "2018-01-10",
+        "departament": "Informàtica",
+        "assignatura": [
+          {
+            "id_assignatura": 1,
+            "nom_assignatura": "Programació",
+            "cicle": "DAM",
+            "data_inici": "2025-09-10",
+            "data_final": "2026-06-15"
+          },
+          {
+            "id_assignatura": 2,
+            "nom_assignatura": "Llenguatge de marques",
+            "cicle": "DAW"
+          }
+        ]
+      }
+    ]
+  }
+}
